@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MetricFlow | SaaS Operations Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input class="nav-check" type="checkbox" id="nav-check" aria-label="Toggle navigation">
+
+  <header class="topbar">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="MetricFlow home">
+        <span class="brand-icon">M</span>
+        <span>MetricFlow</span>
+      </a>
+
+      <label class="menu" for="nav-check" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <div class="nav-links">
+        <a href="#platform">Platform</a>
+        <a href="#insights">Insights</a>
+        <a href="#security">Security</a>
+        <a href="#pricing">Pricing</a>
+        <a class="signin" href="#demo">Sign in</a>
+        <a class="nav-button" href="#demo">Book Demo</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Revenue operations command center</p>
+          <h1>One dashboard for pipeline, cash, and customer health.</h1>
+          <p>
+            MetricFlow gives SaaS teams a shared operating view across sales, success, finance, and leadership without spreadsheet drift.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#demo">Start Free Trial</a>
+            <a class="secondary-button" href="#platform">View Platform</a>
+          </div>
+          <div class="proof-row" aria-label="Trusted company metrics">
+            <span>4.9/5 customer rating</span>
+            <span>SOC 2 ready controls</span>
+            <span>Setup in 14 days</span>
+          </div>
+        </div>
+
+        <section class="dashboard-shell" aria-label="MetricFlow dashboard preview">
+          <aside class="sidebar">
+            <div class="side-logo">
+              <span></span>
+              <strong>Workspace</strong>
+            </div>
+            <a class="active" href="#">Overview</a>
+            <a href="#">Pipeline</a>
+            <a href="#">Forecast</a>
+            <a href="#">Customers</a>
+            <a href="#">Reports</a>
+          </aside>
+
+          <div class="dashboard-main">
+            <div class="dashboard-header">
+              <div>
+                <span>Q3 Revenue Plan</span>
+                <h2>Executive Overview</h2>
+              </div>
+              <button type="button">Export</button>
+            </div>
+
+            <div class="metric-grid">
+              <article class="metric-card">
+                <span>ARR</span>
+                <strong>$18.6M</strong>
+                <small>+12.4% vs last quarter</small>
+              </article>
+              <article class="metric-card">
+                <span>Net Retention</span>
+                <strong>121%</strong>
+                <small>Expansion up $420K</small>
+              </article>
+              <article class="metric-card">
+                <span>Runway</span>
+                <strong>22 mo</strong>
+                <small>Burn reduced 8%</small>
+              </article>
+            </div>
+
+            <div class="chart-panel">
+              <div class="panel-title">
+                <h3>Revenue Trend</h3>
+                <span>Live forecast</span>
+              </div>
+              <div class="bar-chart" aria-label="Revenue trend bar chart">
+                <span style="--height: 48%"></span>
+                <span style="--height: 62%"></span>
+                <span style="--height: 55%"></span>
+                <span style="--height: 76%"></span>
+                <span style="--height: 69%"></span>
+                <span style="--height: 88%"></span>
+                <span style="--height: 82%"></span>
+                <span style="--height: 94%"></span>
+              </div>
+            </div>
+
+            <div class="work-grid">
+              <div class="pipeline-card">
+                <div class="panel-title">
+                  <h3>Pipeline Risk</h3>
+                  <span>8 accounts</span>
+                </div>
+                <div class="risk-list">
+                  <div><span class="dot red"></span><p>Enterprise renewal slipped</p><strong>$180K</strong></div>
+                  <div><span class="dot amber"></span><p>Legal review pending</p><strong>$92K</strong></div>
+                  <div><span class="dot green"></span><p>Expansion approved</p><strong>$64K</strong></div>
+                </div>
+              </div>
+              <div class="score-card">
+                <span>Health Score</span>
+                <strong>86</strong>
+                <p>Customer risk is down 14% after support response time improved.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="logo-strip">
+      <div class="container logos" aria-label="Customer logos">
+        <span>Northstar</span>
+        <span>CloudNova</span>
+        <span>ArcLabs</span>
+        <span>ScalePeak</span>
+        <span>BrightOps</span>
+      </div>
+    </section>
+
+    <section class="section" id="platform">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Platform</p>
+          <h2>Built for teams that need the same numbers every Monday.</h2>
+          <p>Connect your core systems, define trusted metrics, and give every team a role-specific operating view.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article>
+            <span class="feature-icon">01</span>
+            <h3>Executive dashboards</h3>
+            <p>Board-ready views for ARR, forecast, retention, burn, runway, and growth efficiency.</p>
+          </article>
+          <article>
+            <span class="feature-icon">02</span>
+            <h3>Pipeline intelligence</h3>
+            <p>Spot stalled deals, coverage gaps, risk concentration, and forecast changes before review meetings.</p>
+          </article>
+          <article>
+            <span class="feature-icon">03</span>
+            <h3>Customer health</h3>
+            <p>Unify usage, tickets, renewals, NPS, and CSM notes into one expansion and churn signal.</p>
+          </article>
+          <article>
+            <span class="feature-icon">04</span>
+            <h3>Metric governance</h3>
+            <p>Lock formulas, owners, definitions, and source systems so teams stop debating the data.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section insights" id="insights">
+      <div class="container insights-grid">
+        <div>
+          <p class="eyebrow">Insights</p>
+          <h2>From daily signal to board narrative.</h2>
+          <p>
+            MetricFlow turns raw operational activity into clean, decision-ready summaries for founders, operators, and finance teams.
+          </p>
+          <div class="check-list">
+            <span>Forecast variance by segment</span>
+            <span>Expansion opportunities by product usage</span>
+            <span>Churn risk by renewal date and account owner</span>
+            <span>Cash plan updates tied to hiring and revenue</span>
+          </div>
+        </div>
+
+        <div class="report-card">
+          <div class="report-header">
+            <div>
+              <span>Weekly Brief</span>
+              <h3>Monday Operating Review</h3>
+            </div>
+            <strong>Live</strong>
+          </div>
+          <div class="report-row">
+            <p>Forecast confidence</p>
+            <div class="progress"><span style="width: 82%"></span></div>
+            <strong>82%</strong>
+          </div>
+          <div class="report-row">
+            <p>Renewal coverage</p>
+            <div class="progress"><span style="width: 74%"></span></div>
+            <strong>74%</strong>
+          </div>
+          <div class="report-row">
+            <p>Pipeline creation</p>
+            <div class="progress"><span style="width: 91%"></span></div>
+            <strong>91%</strong>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Segment</th>
+                <th>ARR</th>
+                <th>Risk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Enterprise</td>
+                <td>$9.4M</td>
+                <td><span class="pill amber">Watch</span></td>
+              </tr>
+              <tr>
+                <td>Mid-market</td>
+                <td>$6.8M</td>
+                <td><span class="pill green">Healthy</span></td>
+              </tr>
+              <tr>
+                <td>Startup</td>
+                <td>$2.4M</td>
+                <td><span class="pill red">Review</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section security" id="security">
+      <div class="container security-grid">
+        <div class="security-card">
+          <span class="lock">SEC</span>
+          <h2>Security and governance for sensitive revenue data.</h2>
+          <p>Role-based permissions, audit history, SSO, approved metric definitions, and encrypted data handling are built into every workspace.</p>
+        </div>
+        <div class="security-list">
+          <article>
+            <h3>Access controls</h3>
+            <p>Give leadership, finance, sales, and success teams only the data views they need.</p>
+          </article>
+          <article>
+            <h3>Audit trail</h3>
+            <p>Track metric changes, dashboard edits, exports, and integration updates across the account.</p>
+          </article>
+          <article>
+            <h3>Data freshness</h3>
+            <p>Monitor sync status from CRM, billing, warehouse, support, and product analytics tools.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head narrow">
+          <p class="eyebrow">Pricing</p>
+          <h2>Plans that scale from first ops hire to executive team.</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <p>For early teams replacing spreadsheet reporting.</p>
+            <strong>$149<span>/mo</span></strong>
+            <a href="#demo">Choose Starter</a>
+            <ul>
+              <li>3 dashboards</li>
+              <li>CRM and billing sync</li>
+              <li>Weekly email summary</li>
+            </ul>
+          </article>
+          <article class="price-card featured-price">
+            <div class="badge">Most popular</div>
+            <h3>Growth</h3>
+            <p>For revenue teams operating across functions.</p>
+            <strong>$399<span>/mo</span></strong>
+            <a href="#demo">Choose Growth</a>
+            <ul>
+              <li>Unlimited dashboards</li>
+              <li>Forecast and retention models</li>
+              <li>Role-based permissions</li>
+            </ul>
+          </article>
+          <article class="price-card">
+            <h3>Scale</h3>
+            <p>For companies with complex reporting needs.</p>
+            <strong>Custom</strong>
+            <a href="#demo">Contact Sales</a>
+            <ul>
+              <li>Warehouse integration</li>
+              <li>Advanced governance</li>
+              <li>Dedicated implementation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo section" id="demo">
+      <div class="container demo-grid">
+        <div>
+          <p class="eyebrow">Book a demo</p>
+          <h2>See what your operating rhythm could look like in MetricFlow.</h2>
+          <p>Share your role and team size. We will tailor the walkthrough to the metrics you manage.</p>
+        </div>
+
+        <form class="demo-form" aria-label="Book a MetricFlow demo">
+          <label>
+            <span>Work Email</span>
+            <input type="email" placeholder="you@company.com">
+          </label>
+          <label>
+            <span>Company Size</span>
+            <select>
+              <option>1-50 employees</option>
+              <option>51-250 employees</option>
+              <option>251-1000 employees</option>
+              <option>1000+ employees</option>
+            </select>
+          </label>
+          <label>
+            <span>Primary Goal</span>
+            <textarea rows="4" placeholder="Forecasting, customer health, board reporting..."></textarea>
+          </label>
+          <button type="submit">Request Demo</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-icon">M</span>
+          <span>MetricFlow</span>
+        </a>
+        <p>Shared operating intelligence for ambitious SaaS teams.</p>
+      </div>
+      <div>
+        <h3>Product</h3>
+        <a href="#platform">Platform</a>
+        <a href="#insights">Insights</a>
+        <a href="#security">Security</a>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <a href="#pricing">Pricing</a>
+        <a href="#demo">Demo</a>
+        <a href="#home">Customers</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="mailto:hello@metricflow.example">hello@metricflow.example</a>
+        <a href="tel:+15550143720">+1 555 014 3720</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
